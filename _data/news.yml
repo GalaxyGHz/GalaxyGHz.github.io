@@ -5,10 +5,10 @@
   headline: "Completed the **Erasmus Mundus Joint Master in Artificial Intelligence with a 9.75/10.0 GPA**, graduating **cum laude**. [LinkedIn Post](https://lnkd.in/p/e_5j9NPB)"
 
 - date: "August 2026"
-  headline: "Published [XFeat Revisited: Reproducibility and Evaluation of a Lightweight Image Matcher](https://openreview.net/forum?id=2WI889Ulin) in **TMLR** with a Reproducibility Certification."
+  headline: "Published [XFeat Revisited: Reproducibility and Evaluation of a Lightweight Image Matcher](https://openreview.net/forum?id=2WI889Ulin) in **TMLR** with a Reproducibility Certification. Selected for presentation at the MLRC Reproducibility Track, **NeurIPS 2026** in Sydney."
 
 - date: "June 2026"
-  headline: "Defended my master's thesis at the University of Ljubljana with grade 10/10, presenting **DeMeTer**, a dense memory-based point tracker that achieved a 4.1% relative improvement in δavg over the strongest prior method while operating in real time. [Master Thesis](/docs/Lazar_Dokovic_master_thesis.pdf)"
+  headline: "Defended my master's thesis at the University of Ljubljana with grade 10/10, presenting **DeMeTer**, a dense memory-based point tracker that achieved a 8.1% relative improvement in δavg over the strongest prior online method while running 6.7x faster and operating in real time. [Master Thesis](/docs/Lazar_Dokovic_master_thesis.pdf)"
 
 - date: "April 2026"
   headline: "Received the **Best Poster Award** in the Erasmus Mundus Joint Master in Artificial Intelligence for presenting my research on dense memory-based visual point tracking. [Poster](/docs/Lazar_Dokovic_poster.pdf)"
